@@ -1,0 +1,22 @@
+Model Comparison on Test Set
+
+Dataset:
+dataset_v3_expanded test split
+
+Images:
+88
+
+Instances:
+132
+
+Summary:
+
+Model                         Input size    all mAP50    all mAP50-95    rigid mAP50    flexible mAP50    traversable mAP50
+YOLO11n-512 fullbox           512           0.669        0.433           0.584          0.598             0.825
+YOLO11n-640 fullbox           640           0.621        0.366           0.589          0.533             0.739
+YOLOv8n-640 fullbox           640           0.574        0.356           0.583          0.332             0.808
+YOLO11s-640 fullbox           640           0.560        0.364           0.553          0.409             0.718
+YOLO-World fine-tune          512           0.219        0.130           0.372          0.137             0.147
+
+Final selection:
+YOLO11n-512 fullbox was selected as the final main detector because it achieved the highest all mAP50 and mAP50-95 on the test set while maintaining a lightweight model structure.

@@ -1,0 +1,33 @@
+model: weights/yolo11n_512_fullbox_exp14_best.pt
+imgsz: 512
+base_conf: 0.05
+iou: 0.5
+
+class_names:
+  0: rigid_obstacle
+  1: flexible_obstacle
+  2: traversable_obstacle
+
+class_thresholds:
+  0: 0.18
+  1: 0.18
+  2: 0.25
+
+postprocess:
+  same_class_nms_iou: 0.5
+  safety_priority_iou: 0.75
+  min_area_ratio: 0.0005
+
+  flexible_large_area_ratio: 0.60
+  flexible_large_area_min_conf: 0.50
+
+  rigid_large_area_ratio: 0.45
+  rigid_large_area_min_conf: 0.35
+
+  traversable_min_bottom_ratio: 0.45
+  rigid_min_bottom_ratio: 0.30
+
+robot_actions:
+  0: Absolute Evasion
+  1: High-Risk Alert
+  2: Gait Adjustment

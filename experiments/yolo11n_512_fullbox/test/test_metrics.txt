@@ -1,0 +1,48 @@
+YOLO11n-512 Fullbox Test Results
+
+Model:
+YOLO11n
+
+Input size:
+512 x 512
+
+Annotation strategy:
+Fullbox annotation
+
+Dataset split:
+test
+
+Images:
+88
+
+Instances:
+132
+
+Class-wise results:
+
+all:
+Precision = 0.703
+Recall = 0.624
+mAP50 = 0.669
+mAP50-95 = 0.433
+
+rigid_obstacle:
+Precision = 0.711
+Recall = 0.571
+mAP50 = 0.584
+mAP50-95 = 0.391
+
+flexible_obstacle:
+Precision = 0.527
+Recall = 0.625
+mAP50 = 0.598
+mAP50-95 = 0.315
+
+traversable_obstacle:
+Precision = 0.871
+Recall = 0.676
+mAP50 = 0.825
+mAP50-95 = 0.592
+
+Conclusion:
+YOLO11n-512 fullbox achieved the best overall test performance among all compared models. It was selected as the final main detector.

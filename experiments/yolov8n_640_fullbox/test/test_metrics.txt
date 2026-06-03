@@ -1,0 +1,39 @@
+YOLOv8n-640 Fullbox Test Results
+
+Model:
+YOLOv8n
+
+Input size:
+640 x 640
+
+Annotation strategy:
+Fullbox annotation
+
+Dataset split:
+test
+
+Images:
+88
+
+Instances:
+132
+
+Class-wise results:
+
+all:
+Precision = 0.611
+Recall = 0.573
+mAP50 = 0.574
+mAP50-95 = 0.356
+
+rigid_obstacle:
+mAP50 = 0.583
+
+flexible_obstacle:
+mAP50 = 0.332
+
+traversable_obstacle:
+mAP50 = 0.808
+
+Conclusion:
+YOLOv8n-640 fullbox was used as a cross-version comparison model. It performed reasonably on traversable_obstacle but showed weaker generalization on flexible_obstacle.

@@ -1,0 +1,39 @@
+YOLO11s-640 Fullbox Test Results
+
+Model:
+YOLO11s
+
+Input size:
+640 x 640
+
+Annotation strategy:
+Fullbox annotation
+
+Dataset split:
+test
+
+Images:
+88
+
+Instances:
+132
+
+Class-wise results:
+
+all:
+Precision = 0.523
+Recall = 0.573
+mAP50 = 0.560
+mAP50-95 = 0.364
+
+rigid_obstacle:
+mAP50 = 0.553
+
+flexible_obstacle:
+mAP50 = 0.409
+
+traversable_obstacle:
+mAP50 = 0.718
+
+Conclusion:
+YOLO11s-640 fullbox was tested to evaluate whether a larger model could improve performance. The result shows that increasing model size did not improve overall test performance on the current dataset.

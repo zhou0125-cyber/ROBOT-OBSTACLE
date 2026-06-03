@@ -1,0 +1,39 @@
+YOLO11n-640 Fullbox Test Results
+
+Model:
+YOLO11n
+
+Input size:
+640 x 640
+
+Annotation strategy:
+Fullbox annotation
+
+Dataset split:
+test
+
+Images:
+88
+
+Instances:
+132
+
+Class-wise results:
+
+all:
+Precision = 0.657
+Recall = 0.626
+mAP50 = 0.621
+mAP50-95 = 0.366
+
+rigid_obstacle:
+mAP50 = 0.589
+
+flexible_obstacle:
+mAP50 = 0.533
+
+traversable_obstacle:
+mAP50 = 0.739
+
+Conclusion:
+YOLO11n-640 fullbox was used as the baseline model for input-size comparison. Compared with YOLO11n-512, it achieved lower all mAP50 and mAP50-95 on the test set.

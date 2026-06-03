@@ -1,0 +1,48 @@
+YOLO-World Fine-tune Test Results
+
+Model:
+YOLO-World yolov8s-worldv2
+
+Input size:
+512 x 512
+
+Annotation strategy:
+Fullbox annotation with action-driven class names
+
+Dataset split:
+test
+
+Images:
+88
+
+Instances:
+132
+
+Class-wise results:
+
+all:
+Precision = 0.263
+Recall = 0.351
+mAP50 = 0.219
+mAP50-95 = 0.130
+
+rigid indoor obstacle:
+Precision = 0.268
+Recall = 0.633
+mAP50 = 0.372
+mAP50-95 = 0.245
+
+flexible entanglement obstacle:
+Precision = 0.145
+Recall = 0.220
+mAP50 = 0.137
+mAP50-95 = 0.0676
+
+traversable low flat obstacle:
+Precision = 0.376
+Recall = 0.200
+mAP50 = 0.147
+mAP50-95 = 0.0775
+
+Conclusion:
+YOLO-World fine-tune achieved much lower performance than YOLO11n-512 fullbox on the same test set. This indicates that YOLO-World is not suitable as the final main detector for this action-driven three-class obstacle detection task. It is retained as an open-vocabulary comparison and supplementary experiment.

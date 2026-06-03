@@ -1,0 +1,40 @@
+action_classes:
+  rigid_obstacle:
+    action: Absolute Evasion
+    description: 刚性障碍物，具有较高碰撞风险，需要绕行或重新规划路径。
+
+  flexible_obstacle:
+    action: High-Risk Alert
+    description: 柔性、易变形或可能缠绕机器人腿部/电机的障碍物，需要优先警戒和避让。
+
+  traversable_obstacle:
+    action: Gait Adjustment
+    description: 低矮、平整、可跨越障碍物，可通过减速或步态调整通过。
+
+yolo_world_mapping:
+  flexible_obstacle:
+    - wire
+    - cable
+    - power cord
+    - charging cable
+    - sock
+    - plastic bag
+    - shopping bag
+    - cloth
+    - curtain
+
+  rigid_obstacle:
+    - box
+    - chair leg
+    - table leg
+    - chair
+    - stool
+    - shoe
+    - slipper
+    - umbrella
+
+  traversable_obstacle:
+    - floor mat
+    - scale
+    - cardboard
+    - flat cardboard

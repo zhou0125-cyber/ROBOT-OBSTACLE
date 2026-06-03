@@ -1,0 +1,12 @@
+path: ./dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+
+names:
+  0: rigid_obstacle
+  1: flexible_obstacle
+  2: traversable_obstacle

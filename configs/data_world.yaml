@@ -1,0 +1,10 @@
+path: E:/LAIO_Project/v2/dataset_v3_expanded
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: rigid indoor obstacle
+  1: flexible entanglement obstacle
+  2: traversable low flat obstacle

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ultralytics / YOLO temporary files
+runs/
+*.cache
+*.tmp
+*.log
+
+# Full dataset should not be committed directly
+dataset/images/
+dataset/labels/
+
+# Compressed raw packages
+*.zip
+*.rar
+*.7z
+
+# Large model weights
+*.pt
+!weights/yolo11n_512_fullbox_exp14_best.pt
+
+# Exported deployment files
+*.onnx
+*.engine
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
